@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 29 - jQuery Effects</title>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    .box {
+      width: 200px;
+      height: 100px;
+      background-color: teal;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+  <h2>Day 29 - Practicing jQuery Effects</h2>
+
+  <button id="fadeInBtn">Fade In</button>
+  <button id="fadeOutBtn">Fade Out</button>
+  <button id="fadeToggleBtn">Fade Toggle</button>
+  <button id="slideDownBtn">Slide Down</button>
+  <button id="slideUpBtn">Slide Up</button>
+  <button id="slideToggleBtn">Slide Toggle</button>
+
+  <div class="box">Hello, I’m a jQuery Box!</div>
+
+  <script>
+    $(document).ready(function(){
+      $("#fadeInBtn").click(function(){
+        $(".box").fadeIn(1000);
+      });
+      $("#fadeOutBtn").click(function(){
+        $(".box").fadeOut(1000);
+      });
+      $("#fadeToggleBtn").click(function(){
+        $(".box").fadeToggle(1000);
+      });
+      $("#slideDownBtn").click(function(){
+        $(".box").slideDown(1000);
+      });
+      $("#slideUpBtn").click(function(){
+        $(".box").slideUp(1000);
+      });
+      $("#slideToggleBtn").click(function(){
+        $(".box").slideToggle(1000);
+      });
+    });
+  </script>
+</body>
+</html>
